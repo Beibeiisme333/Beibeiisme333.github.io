@@ -39,10 +39,14 @@ I am Gaoyi Tian, currently a first-year Ph.D. student at BIOPIC, Peking Universi
     * Gal games
     * Gacha games
   * **I Watch Anime**
-    * Moe-trash 
+    * Moe-trash
+  * **I Collect Anime Figures**
+    * Where a big chunk of my scholarship goes
+    * Currently running out of dorm space
   * **I Play the Guitar**
     * Both acoustic and electric
     * Fingerstyle
+    * Making my dorm space even tighter
   * **I'm a Football Fan**
     * Argentina
     * Liverpool FC
