@@ -40,5 +40,6 @@ I am Gaoyi Tian, currently a first-year Ph.D. student at BIOPIC, Peking Universi
     * Gacha games
   * **Animation**:
     * Moe-trash 
-  * **Acoustic Guitar**:
+  * **Guitar**:
+    * Both Acoustic and Electric
     * Fingerstyle
