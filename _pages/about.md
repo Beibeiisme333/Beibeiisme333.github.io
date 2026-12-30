@@ -33,17 +33,17 @@ I am Gaoyi Tian, currently a first-year Ph.D. student at BIOPIC, Peking Universi
 * **National Scholarship**, 2025
 
 ## <i class="fas fa-fw fa-coffee"></i> Life Is Not All About Work
-  * **Family**:
-    * Always be the most important
-  * **Video Games**:
+  * **I Love My Family**
+    * Always the most important 
+  * **I Enjoy Video Games**
     * Gal games
     * Gacha games
-  * **Animation**:
+  * **I Watch Anime**
     * Moe-trash 
-  * **Guitar**:
-    * Both Acoustic and Electric
+  * **I Play the Guitar**
+    * Both acoustic and electric
     * Fingerstyle
-  * **Football**
-    * Argentina national team
+  * **I'm a Football Fan**
+    * Argentina
     * Liverpool FC
     * Inter Milan
