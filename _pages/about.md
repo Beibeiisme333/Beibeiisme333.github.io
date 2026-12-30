@@ -36,7 +36,6 @@ I am Gaoyi Tian, currently a first-year Ph.D. student at BIOPIC, Peking Universi
     * Always be the most important
   * **Video Games**:
     * Gal games
-    * Sandbox games
     * Gacha games
   * **Animation**:
     * Moe-trash 
