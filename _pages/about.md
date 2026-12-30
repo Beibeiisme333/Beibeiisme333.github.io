@@ -43,3 +43,7 @@ I am Gaoyi Tian, currently a first-year Ph.D. student at BIOPIC, Peking Universi
   * **Guitar**:
     * Both Acoustic and Electric
     * Fingerstyle
+  * **Football**
+    * Argentina national team
+    * Liverpool FC
+    * Inter Milan
