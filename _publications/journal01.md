@@ -1,8 +1,8 @@
 ---
-title: "Not Yet..."
+title: "No Journal Papers Yet"
 collection: publications
 category: manuscripts
-excerpt: 'Null'
-date: 2009-10-01
-venue: 'Null'
+excerpt: 'Now authors for a nonexistent paper...'
+date: 2004-05-05
+venue: 'Future Paper'
 ---
