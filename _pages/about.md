@@ -12,15 +12,16 @@ I am Gaoyi Tian, currently a first-year Ph.D. student at BIOPIC, Peking Universi
 
 ## <i class="fas fa-fw fa-rocket"></i> Interests
 * **Bioinformatics**:
-  * Cancer genome
+  * Genomics
+  * Single-cell transcriptomics
+  * Spatial transcriptomics
 * **Oncology**:
-  * Latent driver mutations
-  * Molecular mechanisms
+  * Driver mutation
+  * Cancer progression
+  * Metastasis
 * **AI4Science**:
-  * Cancer classification
-  * Prediction of primary or metastatic sites
-  * MIL for genomic data
-  * Attribution for interpretability and discoveries
+  * Methods for diagnosis and data mining
+  * Methods for better analysis
 
 ## <i class="fas fa-fw fa-graduation-cap"></i> Educations
 * **Peking University**, Beijing, China
