@@ -31,7 +31,7 @@ I am Gaoyi Tian, currently a first-year Ph.D. student at BIOPIC, Peking Universi
 ## <i class="fas fa-fw fa-award"></i> Selected Honors and Awards
 * **National Scholarship**, 2025
 
-## <i class="fas fa-fw fa-coffee"></i> Life Is Not All About Work :)
+## <i class="fas fa-fw fa-coffee"></i> Life Is Not All About Work
   * **Family**:
     * Always be the most important
   * **Video Games**:
