@@ -3,8 +3,8 @@ title: "EC-MIL: Disentangling Evidence and Context for Intrinsic Instance-Level 
 collection: publications
 category: conferences
 permalink: /publication/ICLR 2027 EC-MIL
-excerpt: 'This paper is about a famous math equation, $$E=mc^2$$'
-date: 2026-12-17
+excerpt: 'A MIL framework that disentangles instance-local evidence from bag-level context to achieve efficient and intrinsic instance-level attribution maintaining comparable predictive performance of the original backbone.'
+date: 2027-04-26
 venue: 'ICLR 2027'
 paperurl: 'https://academicpages.github.io/files/paper3.pdf'
 citation: 'Your Name, You. (2024). &quot;Paper Title Number 3.&quot; <i>GitHub Journal of Bugs</i>. 1(3).'
