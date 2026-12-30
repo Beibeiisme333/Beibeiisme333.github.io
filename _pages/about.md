@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am Gaoyi Tian, currently a first-year Ph.D. student at BIOPIC, Peking University, under the supervision of Prof. Fan Bai. Prior to this, I obtained my B.S. in Biology from Xiamen University in 2026. My research currently focuses on the intersection of Bioinformatics, Oncology, and AI4Science, with a particular interest in leveraging deep learning (for example, MIL and feature attribution) to decode cancer genomes and discover latent molecular mechanisms.
+I am Gaoyi Tian, currently a first-year Ph.D. student at BIOPIC, Peking University, under the supervision of Prof. Fan Bai. Prior to this, I obtained my B.S. in Biology from Xiamen University in 2026. My research currently focuses on the intersection of Bioinformatics, Oncology, and AI4Science, with a particular interest in applying computational methods to extract insights from biomedical data and developing tools to tackle previously intractable analytical challenges.
 
 ## <i class="fas fa-fw fa-rocket"></i> Interests
 * **Bioinformatics**:
